@@ -1,0 +1,17 @@
+# Chapter index
+
+- [Start here](start.md)
+- [1. Exploit local repetition before adding a complex model](chapters/01.md)
+- [2. Put probability and code length to work](chapters/02.md)
+- [Chapter 3: Dictionary compression](chapters/03.md)
+- [4. Compressing pictures](chapters/04.md)
+- [5. Other routes to a smaller representation](chapters/05.md)
+- [Appendix A. The ASCII Code](chapters/appendix-a.md)
+- [Appendix B. Bibliography](chapters/appendix-b.md)
+- [Appendix C. Curves That Fill Space](chapters/appendix-c.md)
+- [Appendix D. Determinants and Matrices](chapters/appendix-d.md)
+- [Appendix E. Error Correcting Codes](chapters/appendix-e.md)
+- [Appendix F. Fourier Transform](chapters/appendix-f.md)
+- [Appendix G. Group 4 Codes Summary](chapters/appendix-g.md)
+- [Appendix H. Hashing](chapters/appendix-h.md)
+- [Appendix I. Interpolating Polynomials](chapters/appendix-i.md)

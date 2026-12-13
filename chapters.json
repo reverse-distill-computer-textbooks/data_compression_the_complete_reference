@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Exploit local repetition before adding a complex model",
+    "file": "chapters/01.md",
+    "part": "Core methods"
+  },
+  {
+    "title": "2. Put probability and code length to work",
+    "file": "chapters/02.md",
+    "part": "Core methods"
+  },
+  {
+    "title": "Chapter 3: Dictionary compression",
+    "file": "chapters/03.md",
+    "part": "Core methods"
+  },
+  {
+    "title": "4. Compressing pictures",
+    "file": "chapters/04.md",
+    "part": "Core methods"
+  },
+  {
+    "title": "5. Other routes to a smaller representation",
+    "file": "chapters/05.md",
+    "part": "Core methods"
+  },
+  {
+    "title": "Appendix A. The ASCII Code",
+    "file": "chapters/appendix-a.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix B. Bibliography",
+    "file": "chapters/appendix-b.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix C. Curves That Fill Space",
+    "file": "chapters/appendix-c.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix D. Determinants and Matrices",
+    "file": "chapters/appendix-d.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix E. Error Correcting Codes",
+    "file": "chapters/appendix-e.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix F. Fourier Transform",
+    "file": "chapters/appendix-f.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix G. Group 4 Codes Summary",
+    "file": "chapters/appendix-g.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix H. Hashing",
+    "file": "chapters/appendix-h.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix I. Interpolating Polynomials",
+    "file": "chapters/appendix-i.md",
+    "part": "Appendices"
+  }
+]
